@@ -1,0 +1,5 @@
+[core]
+    remote = tp1-medux
+    autostage = true
+['remote "tp1-medux"']
+    url = C:\Users\Hamza\Downloads\TP1-Medux
